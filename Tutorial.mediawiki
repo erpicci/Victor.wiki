@@ -79,7 +79,7 @@ Please refer to the [http://protein.bio.unipd.it/victor_doxygen/index.html Victo
 
 
 
-= Building a multiple sequence alignment - Feng-Doolittle =
+= Multiple sequence alignment - Feng-Doolittle =
 The '''fengdoolittle''' algorithm is one of the oldest and most mature methods to produce a multiple sequence alignment from a library of sequences. There are very vew tunable parameters, hence it is the easiest tool for this purpose:
 
   --in <name>     Name of input FASTA file
@@ -90,7 +90,7 @@ The '''fengdoolittle''' algorithm is one of the oldest and most mature methods t
 
 
 
-= Building a multiple sequence alignment - ClustalW =
+= Multiple sequence alignment - ClustalW =
 The '''clustalw''' tool can be used to generate a multiple alignment from a set of sequence. Like the ''phyltree'' program, many options are available to the user:
 
   --in:  Path to input FASTA file
@@ -117,6 +117,8 @@ The following example is obtained using a library of CYC1 Cytochrome genes from 
 The output clustal string was used as input for the [http://www.jalview.org/ Jalview] tool, producing a visual representation of the alignment, along with its consensus sequence and quality.
 
 [[Msa.png|thumb|upright=2.5|center|Output of ''clustalw'', rendered with [http://www.jalview.org/ Jalview].]]
+
+
 
 == Extending the code ==
 The '''clustalw'' API can be used within a C++ project.

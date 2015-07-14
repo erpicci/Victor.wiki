@@ -1,3 +1,3 @@
 Documentation is factored as [[Introduction]], [[Features]] and [[Tutorial]], to match [http://protein.bio.unipd.it/victor/index.php/Main_Page Official Victor Documentation] style.
 
-This wiki is written using hybrid MediaWiki/MarkDown syntax to be compatibile both with [Official Victor Documentation](http://protein.bio.unipd.it/victor/index.php/Main_Page) and GitHub wikies.
+This wiki is written using hybrid MediaWiki/MarkDown syntax to be compatibile both with [http://protein.bio.unipd.it/victor/index.php/Main_Page Official Victor Documentation] and GitHub wikies.

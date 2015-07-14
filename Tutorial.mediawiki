@@ -13,8 +13,6 @@ The resulting phylogenetic tree is saved in Newick format.
 
 
 == Example ==
-[[Phyltree.png|thumb|upright=1.5|right|Output of ''phyltree'', rendered with [http://etetoolkit.org/treeview/ TreeView].]]
-
 The following example is obtained using a library of CYC1 Cytochrome genes from various species simply running the command:
 
   phyltree --in /home/victor/cyc1_input.fasta -m /home/victor/data/blosum62.dat -d 2
@@ -29,6 +27,8 @@ The following example is obtained using a library of CYC1 Cytochrome genes from 
    :0.0434401):0.0434401):0.104043):0.169192):0.810171):0.217969);
 
 The output Newick string was used as input for the [http://etetoolkit.org/treeview/ TreeView] online tool, producing a visual representation of the tree.
+
+[[Phyltree.png|thumb|upright=1.5|right|Output of ''phyltree'', rendered with [http://etetoolkit.org/treeview/ TreeView].]]
 
 
 
@@ -75,7 +75,7 @@ The '''phyltree''' API can be used within a C++ project.
     return 0;
   }
 
-Please refer to the [http://protein.bio.unipd.it/victor_doxygen/index.html Victor http://protein.bio.unipd.it/victor_doxygen/index.html Documentation] for more detailed information.
+Please refer to the [http://protein.bio.unipd.it/victor_doxygen/index.html Victor Doxygen Documentation] for more detailed information.
 
 
 

@@ -35,7 +35,7 @@ The output Newick string was used as input for the [http://etetoolkit.org/treevi
 == Extending the code ==
 The '''phyltree''' API can be used within a C++ project.
 
-  #include <phylo.h>
+  include <phylo.h>
   using namespace Victor;
   using namespace Victor::Align2;
   using namespace Victor::Phylo;
@@ -58,7 +58,6 @@ The '''phyltree''' API can be used within a C++ project.
     // Distance metrics, i.e. percent identity
     IdentityPercentage build_matrix(substitution_matrix, gap_function);
     
-    
     // Custering algorithm, i.e. neighbor joining
     NJ build_tree;
     
@@ -80,7 +79,7 @@ Please refer to the [http://protein.bio.unipd.it/victor_doxygen/index.html Victo
 
 
 = Multiple sequence alignment - Feng-Doolittle =
-The '''fengdoolittle''' algorithm is one of the oldest and most mature methods to produce a multiple sequence alignment from a library of sequences. There are very vew tunable parameters, hence it is the easiest tool for this purpose:
+The '''fengdoolittle''' algorithm is one of the oldest and most mature methods to produce a multiple sequence alignment from a library of sequences. There are few tunable parameters, hence it is the easiest tool for this purpose:
 
   --in <name>     Name of input FASTA file
   --out <name>    Name of output alignment file (default: to screen)

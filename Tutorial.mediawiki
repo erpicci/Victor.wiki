@@ -34,8 +34,9 @@ The output Newick string was used as input for the [http://etetoolkit.org/treevi
 
 == Extending the code ==
 The '''phyltree''' API can be used within a C++ project.
-
-  include <phylo.h>
+  
+  #include <phylo.h>
+  
   using namespace Victor;
   using namespace Victor::Align2;
   using namespace Victor::Phylo;
@@ -120,7 +121,7 @@ The output clustal string was used as input for the [http://www.jalview.org/ Jal
 
 
 == Extending the code ==
-The '''clustalw'' API can be used within a C++ project.
+The '''clustalw''' API can be used within a C++ project.
   
   #include <phylo.h>
   

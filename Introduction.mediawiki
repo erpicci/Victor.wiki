@@ -25,4 +25,4 @@ There are several strategies to construct each of the main components:
 
 For a more detailed overview, please refer to the [[Features]] page.
 
-[[File:Msa.svg|thumb|upright=2.8|center|alt=Multiple alignment overview|Overview of the multiple sequence alignment process.]]
+[[Msa2.png|thumb|upright=2.8|center|alt=Multiple alignment overview|Overview of the multiple sequence alignment process.]]

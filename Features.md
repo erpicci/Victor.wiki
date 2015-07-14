@@ -30,7 +30,7 @@ By default, the resulting phylogenetic tree is printed on screen. For more infor
 
 
 
-## Building a multiple alignmen
+## Building a multiple alignment
 **fengdoolittle** is an implementation of the omonymous multiple sequence alignment algorithm. **clustalw** is a clone of the original (but now unsupported) ClustalW program, an improved version of Clustal which allows to build a multiple sequence alignment from a set of sequences using some advance features, such as position-specific gap opening and extension penalties, sequence weighting and use of different substitution matrices as the alignment procedes.
 
 The easiest way to compute a multiple sequence alignment is by running the command:

@@ -1,5 +1,4 @@
-= Phylo library =
-
+# Phylo library
 The Phylo library is about phylogenetic trees and multiple sequence alignments. For an overview and explanation of Phylo classes, please refer to the [http://protein.bio.unipd.it/victor_doxygen/index.html Doxygen documentation]. The key items in the Phylo library are the distance matrix, phylogenetic tree and multiple sequence alignment.
 
 In order to build a distance matrix from an alignment, a distance metric must be specified. There are three available metrics:

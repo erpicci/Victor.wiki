@@ -20,25 +20,25 @@ Multiple sequence alignments can be built from set of sequences. There are two m
 ## Building a phylogenetic tree
 **phyltree** allows to generate a phylogenetic tree from an alignment.
 
- phyltree --in path/to/alignment.fasta
+`phyltree --in path/to/alignment.fasta`
 
 The behaviour of the program can be tuned with optional parameters (such as the distance metrics or the clustering algorithm). The complete documentation for these additional parameters can be viewed with
 
- phyltree -h
+`phyltree -h`
 
 By default, the resulting phylogenetic tree is printed on screen. For more information, see the [[Tutorial]].
 
 
 
 ## Building a multiple alignmen
-'''fengdoolittle''' is an implementation of the omonymous multiple sequence alignment algorithm. '''clustalw''' is a clone of the original (but now unsupported) ClustalW program, an improved version of Clustal which allows to build a multiple sequence alignment from a set of sequences using some advance features, such as position-specific gap opening and extension penalties, sequence weighting and use of different substitution matrices as the alignment procedes.
+**fengdoolittle** is an implementation of the omonymous multiple sequence alignment algorithm. **clustalw** is a clone of the original (but now unsupported) ClustalW program, an improved version of Clustal which allows to build a multiple sequence alignment from a set of sequences using some advance features, such as position-specific gap opening and extension penalties, sequence weighting and use of different substitution matrices as the alignment procedes.
 
 The easiest way to compute a multiple sequence alignment is by running the command:
 
- clustalw --in path/to/alignment.fasta -m /path/to/substitution_matrix.dat
+`clustalw --in path/to/alignment.fasta -m /path/to/substitution_matrix.dat`
 
 which will output the resulting multiple alignment on the screen. The behaviour of the alignment can be changed trhough optional paramters. For a complete reference, launch
 
- clustalw -h
+`clustalw -h`
 
 For a complete documentation, see the [[Tutorial]].

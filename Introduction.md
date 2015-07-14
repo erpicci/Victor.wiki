@@ -3,7 +3,7 @@
 # Phylo
 The **Phylo** package allows building and manipulating [phylogenetic trees](https://en.wikipedia.org/wiki/Phylogenetic_tree) and [multiple sequence alignments](https://en.wikipedia.org/wiki/Multiple_sequence_alignment). It relies on the _Align2_ package, with which shares the modular object oriented design. This package is written in C++11 and follows the Strategy Pattern.
 
-[[File:Phyltree.svg|thumb|upright=1.3|alt=Phylogenetic tree overview|Overview of the phylogenetic tree building process.]]
+[[File:https://raw.githubusercontent.com/wiki/erpicci/Victor/Phyltree.svg|thumb|upright=1.3|alt=Phylogenetic tree overview|Overview of the phylogenetic tree building process.]]
 
 There are three main components in the packages are:
 * **DistanceMatrix** - stores information about sequences and distances among them

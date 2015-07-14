@@ -8,7 +8,7 @@ In order to build a distance matrix from an alignment, a distance metric must be
 
 Phylogenetic trees can be built from a distance matrix using a clustering algorithm. There are three available clustering algorithms:
 * ''UPGMA'': produces a rooted tree in the form of a [https://en.wikipedia.org/wiki/Cladogram cladogram]
-* ''Fitch-Margoliash'': produces an unrooted tree where distances represents relations ancestors and descendants
+* ''Fitch-Margoliash'': produces an unrooted tree where distances represents relations between ancestors and descendants
 * ''Neighbor Joining'': produces an unrooted tree similar to Fitch-Margoliash
 
 Multiple sequence alignments can be built from set of sequences. There are two multiple sequence alignment algorithms supported:
@@ -31,7 +31,7 @@ By default, the resulting phylogenetic tree is printed on screen. For more infor
 
 
 == Building a multiple alignment ==
-'''fengdoolittle'' is an implementation of the omonymous multiple sequence alignment algorithm. '''clustalw''' is a clone of the original (but now unsupported) ClustalW program, an improved version of Clustal which allows to build a multiple sequence alignment from a set of sequences using some advance features, such as position-specific gap opening and extension penalties, sequence weighting and use of different substitution matrices as the alignment procedes.
+'''fengdoolittle''' is an implementation of the omonymous multiple sequence alignment algorithm. '''clustalw''' is a clone of the original (but now unsupported) ClustalW program, an improved version of Clustal which allows to build a multiple sequence alignment from a set of sequences using some advance features, such as position-specific gap opening and extension penalties, sequence weighting and use of different substitution matrices as the alignment procedes.
 
 The easiest way to compute a multiple sequence alignment is by running the command:
 
